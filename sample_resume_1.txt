@@ -1,0 +1,13 @@
+Rahul Sharma
+B.Tech Computer Science
+
+Skills: Python, SQL, Machine Learning, Data Analysis
+
+Projects:
+- Built a sales forecasting model using Python.
+- Developed a web dashboard using Streamlit.
+
+Experience:
+- Intern at ABC Tech (Data Analyst)
+
+Strong communication and problem solving skills.

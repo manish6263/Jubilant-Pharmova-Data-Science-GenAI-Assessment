@@ -1,0 +1,11 @@
+Priya Verma
+B.Tech IT
+
+Skills: Java, HTML, CSS
+
+Projects:
+- Created a college website.
+- Developed a library management system.
+
+Experience:
+- Software Intern at XYZ Solutions.

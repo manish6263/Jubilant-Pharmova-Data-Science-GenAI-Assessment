@@ -1,0 +1,10 @@
+Amit Kumar
+B.Tech Electronics
+
+Skills: C++, Embedded Systems, ML, python 
+
+Projects:
+- Designed IoT based smart home system.
+
+Experience:
+- Internship in hardware testing.
